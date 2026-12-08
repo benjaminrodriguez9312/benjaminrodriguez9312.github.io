@@ -27,19 +27,50 @@ function generateLevel() {
 
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
-  
+  if(obj.type === "obstacle"){
+    makeObstacle(obj);
+  }else if(obj.type === "enemy"){
+    makeEnemy(obj);
+  }else if(obj.type === "powerup"){
+    makePowerup(obj);
+  }else if(obj.type === "goal"){
+    makeGoal(obj);
+  }else if(obj.type === "platform"){
+    makePlatform(obj);
+  }
 }
 
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
+  var filtered = [];
+  for(var i = 0; i < gameObjects.length; i++){
+    if(gameObjects[i].type === type){
+      filtered.push(gameObjects[i]);
+    }
+  }
+  //console.log(filtered);
+  return filtered;
 }
 
 function moveGameObjects(objectList) {
   // TODO 6: Move all game objects of a single type based on speeds
+  for(var i = 0; i < objectList.length; i++){
+    var currentObject = objectList[i];
+    currentObject.x += currentObject.speedX - currentLevel.speed
+  }
 }
 
 function handleProjectileCollisions() {
   // TODO 8: Handle collisions between projectiles and enemies
+  for(var i = 0; i < gameObjects.length; i++){
+    var currentObject = gameObjects[i];
+    for(var j = 0; j < projectiles.length; j++){
+      var currentProjectile = projectiles[j];
+      if(isCollidingWithProjectile(currentObject, currentProjectile)){
+        handleProjectileObjectCollision(j, i)
+      }
+    }
+  }
 }
 
 function handleHallebotGenericCollisions() {
