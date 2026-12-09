@@ -14,7 +14,7 @@ const scenery = {
   building: {
     imageUrl: "images/backgrounds/building.png",
     loopWidth: 1400,
-    instances: [{ x: 100, width: 100, height: 300, speedX: -1 },{ x: 350, width: 100, height: 200, speedX: -1 },{ x: 950, width: 130, height: 175, speedX: -1},{ x: 650, width: 200, height: 200, speedX: -1 }, { x: 1050, width: 250, height:350, speedX: -1 }, { x: 1050, width: 275, height:350, speedX: -1 }],
+    instances: [{ x: 0, width: 100, height: 300, speedX: -1 },{ x: 100, width: 100, height: 300, speedX: -1 },{ x: 200, width: 100, height: 300, speedX: -1 },{ x: 300, width: 100, height: 300, speedX: -1},{ x: 400, width: 100, height: 300, speedX: -1 },{ x: 500, width: 100, height:300, speedX: -1 },{ x: 600, width: 100, height:300, speedX: -1 },{ x: 700, width: 100, height:300, speedX: -1 },{ x: 800, width: 100, height:300, speedX: -1 },{ x: 900, width: 100, height:300, speedX: -1 },{ x: 1000, width: 100, height:300, speedX: -1 },{ x: 1100, width: 100, height:300, speedX: -1 },{ x: 1200, width: 100, height:300, speedX: -1 },{ x: 1300, width: 100, height:300, speedX: -1 },{ x: 1400, width: 100, height: 300, speedX: -1 },],
     x:0,
     width: 100,
     height:300,
@@ -22,6 +22,6 @@ const scenery = {
   lamp: {
     imageUrl: "images/backgrounds/lamp.png",
     loopWidth: 1400,
-    instances: [{ x: 300, width: 30, height: 130, speedX: -3 },{ x: 600, width: 50, height: 150, speedX: -3 },{ x: 1000, width: 70, height: 170, speedX: -3 },{ x: 900, width: 70, height: 175, speedX: -3 },{ x: 1200, width: 90, height: 100, speedX: -3 },{ x: 0, width: 90, height: 100, speedX: -3 }],
+    instances: [{ x: 100, width: 50, height: 150, speedX: -3 },{ x: 300, width: 50, height: 150, speedX: -3 },{ x: 500, width: 50, height: 150, speedX: -3 },{ x: 700, width: 50, height: 150, speedX: -3 },{ x: 900, width: 50, height: 150, speedX: -3 },{ x: 1100, width: 50, height: 150, speedX: -3 },{ x: 1300, width: 50, height: 150, speedX: -3 },],
   },
 };

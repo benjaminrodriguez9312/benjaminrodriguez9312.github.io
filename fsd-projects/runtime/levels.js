@@ -2,7 +2,7 @@
 // TODOs 7, 11, and 12 will require changes to this section
 const LEVELS = [
   {
-    name: "Level 1",
+    name: "Run Hard",
     speed: 2,
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
@@ -31,11 +31,11 @@ const LEVELS = [
         hp: 0,
       },
 
-      { type: "goal", kind: "flag", x: 2000, y: groundY },
+      { type: "goal", kind: "flag", x: 1000, y: groundY },
     ],
   },
   {
-    name: "Level 2",
+    name: "Run Hard  2: Run Harder",
     speed: 3,
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
@@ -67,6 +67,39 @@ const LEVELS = [
       { type: "goal", kind: "flag", x: 2250, y: groundY },
     ],
   },
+  {
+    name: "Run Hard 3: Run Hard With A Vengeance",
+    speed: 3,
+    gameObjects: [
+      { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
+      { type: "enemy", kind: "bug", x: 1600, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 1600, y: groundY - 50 },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 800,
+        y: groundY - 100,
+        contactHealthChange: -5,
+      },
+      { type: "platform", kind: "basicPlatform", x: 600, y: groundY - 60 },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1000,
+        y: groundY - 40,
+        contactHealthChange: -10,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1200,
+        y: groundY - 80,
+        hp: 0,
+      },
+
+      { type: "goal", kind: "flag", x: 2250, y: groundY },
+    ],
+  }
 ];
 
 let currentLevel = LEVELS[0];
