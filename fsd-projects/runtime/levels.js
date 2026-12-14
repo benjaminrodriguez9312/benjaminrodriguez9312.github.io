@@ -4,10 +4,21 @@ const LEVELS = [
   
   /*{
     name: "Run Hard",
-    speed: 3,
+    speed: 4,
     gameObjects: [
-
-    { type: "goal", kind: "flag", x: 1000, y: groundY }
+      { type: "platform", kind: "basicPlatform", x: 1000, y: groundY - 60 },
+      { type: "platform", kind: "basicPlatform", x: 1300, y: groundY - 120 },
+      { type: "platform", kind: "basicPlatform", x: 1600, y: groundY - 120 },
+      { type: "enemy", kind: "bug", x: 1700, y: groundY-160 },
+      { type: "enemy", kind: "bug", x: 2800, y: groundY},
+      { type: "enemy", kind: "bug", x: 400, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 3200, y: groundY},
+      { type: "powerup", kind: "healthUp", x: 600, y: groundY},
+      {type: "obstacle", kind: "spikes", x: 1850, y: groundY },
+      {type: "obstacle", kind: "spikes", x: 2550, y: groundY },
+      {type: "obstacle", kind: "spikes", x: 2600, y: groundY },
+      {type: "obstacle", kind: "spikes", x: 350, y: groundY },
+      { type: "goal", kind: "flag", x: 4000, y: groundY }
     ]
   }, 
   {
@@ -209,7 +220,7 @@ const LEVELS = [
       { type: "goal", kind: "flag", x: 13002.123456789, y: groundY },
 
    ]
-  },*/
+  },
   {
     name: "Run Hard With a Vengeance",
     speed: 4,
@@ -299,10 +310,13 @@ const LEVELS = [
   {
     name: "Live Free or Run Hard",
     speed: 8,
-    gameObjects: [      
+    gameObjects: [   
+      { type: "platform", kind: "basicPlatform", x: 1900, y: groundY - 60 },
+      { type: "goal", kind: "flag", x: 14500, y: groundY },
+
       
     ],
-  },
+  },*/
   {
     name: "A Good Day to Run Hard",
     speed: 8,
