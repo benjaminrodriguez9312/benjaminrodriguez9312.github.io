@@ -321,7 +321,8 @@ const LEVELS = [
     name: "A Good Day to Run Hard",
     speed: 8,
     gameObjects: [      
-      
+      { type: "enemy", kind: "boss", x: 2000, y: groundY },
+      { type: "goal", kind: "flag", x: 15000, y: groundY },
     ],
   }
 ];
@@ -369,6 +370,23 @@ const DEFAULT_VALUES = {
       hp: 1,
       collect: false,
     },
+    boss: {
+   	  imageUrl: "images/interactable/boss.png",
+   	  width: 300,
+   	  height: 300,
+   	  hitWidth: 300,
+   	  hitHeight: 300,
+   	  speedX: 7,
+   	  speedY: 0,
+   	  minY: 0,
+   	  maxY: groundY - 200,
+   	  contactHealthChange: -50,
+   	  contactScoreChange: 0,
+   	  projectileHealthChange: 20,
+   	  projectileScoreChange: 500,
+   	  hp: 25,
+   	  collect: false,
+ 	  },
   },
   powerup: {
     healthUp: {
@@ -427,5 +445,7 @@ const DEFAULT_VALUES = {
       collect: false,
     },
   },
+  
+   
 };
 // === END DEFAULT VALUES ===
