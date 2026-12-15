@@ -2,7 +2,7 @@
 // TODOs 7, 11, and 12 will require changes to this section
 const LEVELS = [
   
-  /*{
+  {
     name: "Run Hard",
     speed: 4,
     gameObjects: [
@@ -11,9 +11,9 @@ const LEVELS = [
       { type: "platform", kind: "basicPlatform", x: 1600, y: groundY - 120 },
       { type: "enemy", kind: "bug", x: 1700, y: groundY-160 },
       { type: "enemy", kind: "bug", x: 2800, y: groundY},
-      { type: "enemy", kind: "bug", x: 400, y: groundY },
+      { type: "enemy", kind: "bug", x: 600, y: groundY },
       { type: "powerup", kind: "healthUp", x: 3200, y: groundY},
-      { type: "powerup", kind: "healthUp", x: 600, y: groundY},
+      { type: "powerup", kind: "healthUp", x: 800, y: groundY},
       {type: "obstacle", kind: "spikes", x: 1850, y: groundY },
       {type: "obstacle", kind: "spikes", x: 2550, y: groundY },
       {type: "obstacle", kind: "spikes", x: 2600, y: groundY },
@@ -307,8 +307,23 @@ const LEVELS = [
       { type: "goal", kind: "flag", x: 14500, y: groundY },
     ],
   },
+  
   {
     name: "Live Free or Run Hard",
+    speed: 8,
+    gameObjects: [      
+      { type: "enemy", kind: "boss", x: 2300, y: groundY },
+      
+      { type: "obstacle", kind: "spikes", x: 10000, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 12000, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 14000, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 16000, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 18000, y: groundY },
+      { type: "goal", kind: "flag", x: 22000, y: groundY },
+    ],
+  },
+  /*{
+    name: "A Good Day To Run Hard",
     speed: 8,
     gameObjects: [   
       { type: "platform", kind: "basicPlatform", x: 1900, y: groundY - 60 },
@@ -317,20 +332,6 @@ const LEVELS = [
       
     ],
   },*/
-  {
-    name: "A Good Day to Run Hard",
-    speed: 8,
-    gameObjects: [      
-      { type: "enemy", kind: "boss", x: 2300, y: groundY },
-      
-      { type: "enemy", kind: "bug", x: 10000, y: groundY-70 },
-      { type: "enemy", kind: "bug", x: 12000, y: groundY-70 },
-      { type: "enemy", kind: "bug", x: 14000, y: groundY-70 },
-      { type: "enemy", kind: "bug", x: 16000, y: groundY-70 },
-      { type: "enemy", kind: "bug", x: 18000, y: groundY-70 },
-      { type: "goal", kind: "flag", x: 30000, y: groundY-7 },
-    ],
-  }
 ];
 
 let currentLevel = LEVELS[0];
@@ -378,19 +379,19 @@ const DEFAULT_VALUES = {
     },
     boss: {
    	  imageUrl: "images/interactable/boss.png",
-   	  width: 300,
+   	  width: 200,
    	  height: 300,
-   	  hitWidth: 100,
+   	  hitWidth: 200,
    	  hitHeight: 300,
    	  speedX: 7,
    	  speedY: 0,
    	  minY: 0,
    	  maxY: groundY - 200,
-   	  contactHealthChange: -50,
+   	  contactHealthChange: -1000005,
    	  contactScoreChange: 0,
    	  projectileHealthChange: 20,
    	  projectileScoreChange: 500,
-   	  hp: 25,
+   	  hp: 20,
    	  collect: false,
  	  },
   },
