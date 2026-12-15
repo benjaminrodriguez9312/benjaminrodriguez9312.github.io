@@ -321,8 +321,14 @@ const LEVELS = [
     name: "A Good Day to Run Hard",
     speed: 8,
     gameObjects: [      
-      { type: "enemy", kind: "boss", x: 2000, y: groundY },
-      { type: "goal", kind: "flag", x: 15000, y: groundY },
+      { type: "enemy", kind: "boss", x: 2300, y: groundY },
+      
+      { type: "enemy", kind: "bug", x: 10000, y: groundY-70 },
+      { type: "enemy", kind: "bug", x: 12000, y: groundY-70 },
+      { type: "enemy", kind: "bug", x: 14000, y: groundY-70 },
+      { type: "enemy", kind: "bug", x: 16000, y: groundY-70 },
+      { type: "enemy", kind: "bug", x: 18000, y: groundY-70 },
+      { type: "goal", kind: "flag", x: 30000, y: groundY-7 },
     ],
   }
 ];
@@ -374,7 +380,7 @@ const DEFAULT_VALUES = {
    	  imageUrl: "images/interactable/boss.png",
    	  width: 300,
    	  height: 300,
-   	  hitWidth: 300,
+   	  hitWidth: 100,
    	  hitHeight: 300,
    	  speedX: 7,
    	  speedY: 0,

@@ -83,6 +83,10 @@ function handleHallebotGenericCollisions() {
       }
     }
   }
+  if (health <= 0 && currentAnimationType !== animationTypes.frontDeath) {
+    currentAnimationType = animationTypes.frontDeath;
+    frameIndex = 0;
+  }
 }
 
 function triggerLevelTransition() {
