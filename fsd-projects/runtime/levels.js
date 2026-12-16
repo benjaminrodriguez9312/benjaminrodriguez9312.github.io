@@ -423,7 +423,7 @@ const DEFAULT_VALUES = {
    	  maxY: groundY - 200,
    	  contactHealthChange: -1000005,
    	  contactScoreChange: 0,
-   	  projectileHealthChange: 20,
+   	  projectileHealthChange: 23,
    	  projectileScoreChange: 500,
    	  hp: 20,
    	  collect: false,
