@@ -2,8 +2,8 @@
 // You can change these colors:
 const THEME = {
   upperBackground: "midnightblue",
-  ground: "#105c01",
-  lowerBackground: "#5a1208",
+  ground: "#494949",
+  lowerBackground: "#0b4618",
 };
 
 // These control the ground position and height:
@@ -12,7 +12,7 @@ const groundHeight = 50; // Height of the ground
 
 // Change these to change the HUD, including health bar colors and sizes
 const HUD_SETTINGS = {
-  textColor: "white",
+  textColor: "black",
   textFont: "20px Arial",
   levelPosition: { x: 20, y: 30 },
   scorePosition: { x: 400, y: 30 },
@@ -35,9 +35,9 @@ const playerJumpStrength = 13; // this is subtracted from the speedY each jump
 const projectileSpeed = 10; // the speed of projectiles
 const projectileDamage = 1; // how much damage a projectile does to an enemy
 const projectileBaseSize = 20; // starting width and height of projectiles (does not actually need to be betweenthe min and max if students want the projectile to start bigger or smaller)
-const projectileMinSize = 15; // minimum width and height of projectiles
-const projectileMaxSize = 35; // maximum width and height of projectiles
-const projectileFlickerRate = 2.5; // the amount of size change per frame for projectile flickering
+const projectileMinSize = 50; // minimum width and height of projectiles
+const projectileMaxSize = 50; // maximum width and height of projectiles
+const projectileFlickerRate = 1; // the amount of size change per frame for projectile flickering
 
 let score = 0;
 let health = 100;
