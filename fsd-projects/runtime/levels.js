@@ -313,7 +313,6 @@ const LEVELS = [
     speed: 8,
     gameObjects: [      
       { type: "enemy", kind: "boss", x: 2300, y: groundY },
-      
       { type: "obstacle", kind: "pizza", x: 10000, y: groundY },
       { type: "obstacle", kind: "pizza", x: 12000, y: groundY },
       { type: "obstacle", kind: "pizza", x: 14000, y: groundY },

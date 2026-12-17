@@ -35,8 +35,8 @@ const playerJumpStrength = 13; // this is subtracted from the speedY each jump
 const projectileSpeed = 10; // the speed of projectiles
 const projectileDamage = 1; // how much damage a projectile does to an enemy
 const projectileBaseSize = 20; // starting width and height of projectiles (does not actually need to be betweenthe min and max if students want the projectile to start bigger or smaller)
-const projectileMinSize = 50; // minimum width and height of projectiles
-const projectileMaxSize = 50; // maximum width and height of projectiles
+const projectileMinSize = 40; // minimum width and height of projectiles
+const projectileMaxSize = 40; // maximum width and height of projectiles
 const projectileFlickerRate = 1; // the amount of size change per frame for projectile flickering
 
 let score = 0;
